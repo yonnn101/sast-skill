@@ -149,7 +149,3 @@ These details change over time. Check them now and then:
 - An AI review complements testing; it doesn't replace it. Confirm important findings with a human reviewer and, where possible, dynamic testing.
 - The fix and test snippets in the class guides are starting points. They haven't been compiled or run against every framework version.
 - Language guides cover common frameworks, not all of them. For anything missing, the language-agnostic guides apply.
-
-## License
-
-Add a `LICENSE` file before publishing (for example MIT or Apache-2.0).
