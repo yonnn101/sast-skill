@@ -1,0 +1,14 @@
+{
+  "name": "sast-skill-skills",
+  "description": "SAST-style security code review skills for Claude: taint tracing, Semgrep/Opengrep and per-language guides.",
+  "owner": {
+    "name": "Yonas Sisay (yonnn101)"
+  },
+  "plugins": [
+    {
+      "name": "sast-skill",
+      "source": "./",
+      "description": "SAST-style security code review for any language, with per-language guides and Semgrep/Opengrep support."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sast-skill",
+  "displayName": "SAST Skill",
+  "description": "SAST-style security code review for any language: attack-surface mapping, taint tracing, Semgrep/Opengrep scanning and rule writing, with per-language guides for 11 language families.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Yonas Sisay (yonnn101)"
+  },
+  "keywords": [
+    "security",
+    "sast",
+    "code-review",
+    "semgrep",
+    "opengrep",
+    "appsec"
+  ]
+}
